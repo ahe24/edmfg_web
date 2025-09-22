@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Questa Product Portfolio - EDMFG</title>
+    <link rel="stylesheet" href="style.css?v=3">
+    <link rel="icon" href="favicon.ico">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <!-- Header (loaded dynamically) -->
+        <div id="header-placeholder"></div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <div class="container">
+            <section class="page-header">
+                <h1>Questa Product Portfolio</h1>
+                <p>Siemens EDA Questa 검증 도구 전체 제품군</p>
+            </section>
+
+            <!-- Product Navigation Tabs -->
+            <div class="product-tabs">
+                <button class="tab-button active" data-tab="simulation">M1 SIMULATION</button>
+                <button class="tab-button" data-tab="formal">N1 STATIC & FORMAL</button>
+                <button class="tab-button" data-tab="analog">A1 ANALOG MIXED SIGNAL</button>
+                <button class="tab-button" data-tab="upgrade">ModelSim Upgrade</button>
+                <button class="tab-button" data-tab="usecases">Use Cases</button>
+            </div>
+
+            <!-- Simulation Products Tab -->
+            <div class="tab-content active" id="simulation">
+                <h2>Simulation Products</h2>
+                <div class="product-grid">
+                    <div class="product-card">
+                        <h3>Questa Core VHDL</h3>
+                        <p class="product-id">ID: QC-VHDL-001</p>
+                        <p>고성능 VHDL 시뮬레이션을 위한 핵심 엔진. IEEE 1076 표준 완전 지원 및 최적화된 성능을 제공합니다.</p>
+                        <div class="product-tags">
+                            <span class="tag">VHDL</span>
+                            <span class="tag">시뮬레이션</span>
+                            <span class="tag">IEEE 1076</span>
+                        </div>
+                    </div>
+
+                    <div class="product-card">
+                        <h3>Questa Core VLOG</h3>
+                        <p class="product-id">ID: QC-VLOG-002</p>
+                        <p>SystemVerilog 및 Verilog 시뮬레이션 엔진. SystemVerilog UVM 지원으로 포괄적인 검증 환경을 제공합니다.</p>
+                        <div class="product-tags">
+                            <span class="tag">Verilog</span>
+                            <span class="tag">SystemVerilog</span>
+                            <span class="tag">UVM</span>
+                        </div>
+                    </div>
+
+                    <div class="product-card">
+                        <h3>Questa Core MixedHDL</h3>
+                        <p class="product-id">ID: QC-MIX-003</p>
+                        <p>VHDL과 Verilog/SystemVerilog 혼합 설계를 위한 통합 시뮬레이션 환경을 제공합니다.</p>
+                        <div class="product-tags">
+                            <span class="tag">Mixed HDL</span>
+                            <span class="tag">VHDL</span>
+                            <span class="tag">Verilog</span>
+                        </div>
+                    </div>
+
+                    <div class="product-card">
+                        <h3>Questa Prime</h3>
+                        <p class="product-id">ID: QP-001</p>
+                        <p>엔터프라이즈급 시뮬레이션 성능과 확장성을 제공하는 프리미엄 시뮬레이션 플랫폼입니다.</p>
+                        <div class="product-tags">
+                            <span class="tag">High Performance</span>
+                            <span class="tag">Enterprise</span>
+                        </div>
+                    </div>
+
+                    <div class="product-card">
+                        <h3>Questa VIQ (Verification Intelligence & Quality)</h3>
+                        <p class="product-id">ID: QV-VIQ-004</p>
+                        <p>AI 기반 검증 지능과 품질 분석을 통해 검증 효율성을 극대화하는 차세대 도구입니다.</p>
+                        <div class="product-tags">
+                            <span class="tag">AI</span>
+                            <span class="tag">Intelligence</span>
+                            <span class="tag">Quality</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Static & Formal Products Tab -->
+            <div class="tab-content" id="formal">
+                <h2>Static & Formal Verification Products</h2>
+                <div class="product-grid">
+                    <div class="product-card">
+                        <h3>Questa Lint</h3>
+                        <p class="product-id">ID: QL-LINT-001</p>
+                        <p>RTL 코드 품질 검증 및 디자인 룰 체크를 위한 정적 분석 도구입니다.</p>
+                        <div class="product-tags">
+                            <span class="tag">Static Analysis</span>
+                            <span class="tag">Code Quality</span>
+                        </div>
+                    </div>
+
+                    <div class="product-card">
+                        <h3>Questa CDC (Clock Domain Crossing)</h3>
+                        <p class="product-id">ID: QF-CDC-002</p>
+                        <p>클록 도메인 간 신호 전송 검증 및 메타스테이빌리티 분석 도구입니다.</p>
+                        <div class="product-tags">
+                            <span class="tag">CDC</span>
+                            <span class="tag">Clock Domain</span>
+                        </div>
+                    </div>
+
+                    <div class="product-card">
+                        <h3>Questa Formal AutoCheck</h3>
+                        <p class="product-id">ID: QF-AUTO-003</p>
+                        <p>자동 속성 생성 및 형식 검증을 통한 설계 오류 조기 발견 도구입니다.</p>
+                        <div class="product-tags">
+                            <span class="tag">Formal</span>
+                            <span class="tag">Auto Property</span>
+                        </div>
+                    </div>
+
+                    <div class="product-card">
+                        <h3>Questa PropCheck</h3>
+                        <p class="product-id">ID: QF-PROP-004</p>
+                        <p>SVA(SystemVerilog Assertion) 기반 속성 검증 및 커버리지 분석 도구입니다.</p>
+                        <div class="product-tags">
+                            <span class="tag">SVA</span>
+                            <span class="tag">Property Check</span>
+                        </div>
+                    </div>
+
+                    <div class="product-card">
+                        <h3>Questa SLEC (Sequential Logic Equivalence Checking)</h3>
+                        <p class="product-id">ID: QF-SLEC-005</p>
+                        <p>순차 논리 등가성 검증을 통한 설계 변경 사항의 기능적 정확성을 보장합니다.</p>
+                        <div class="product-tags">
+                            <span class="tag">Equivalence</span>
+                            <span class="tag">Sequential Logic</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Analog Mixed Signal Tab -->
+            <div class="tab-content" id="analog">
+                <h2>Analog Mixed Signal Products</h2>
+                <div class="product-grid">
+                    <div class="product-card">
+                        <h3>Questa ADMS Kernel</h3>
+                        <p class="product-id">ID: QA-KERN-001</p>
+                        <p>아날로그/혼합신호 시뮬레이션의 핵심 엔진으로 SPICE와 HDL 통합 환경을 제공합니다.</p>
+                        <div class="product-tags">
+                            <span class="tag">Analog</span>
+                            <span class="tag">SPICE</span>
+                            <span class="tag">Kernel</span>
+                        </div>
+                    </div>
+
+                    <div class="product-card">
+                        <h3>Questa ADMS RF</h3>
+                        <p class="product-id">ID: QA-RF-002</p>
+                        <p>RF 회로 설계 및 검증을 위한 전문 시뮬레이션 환경과 분석 도구를 제공합니다.</p>
+                        <div class="product-tags">
+                            <span class="tag">RF</span>
+                            <span class="tag">Wireless</span>
+                        </div>
+                    </div>
+
+                    <div class="product-card">
+                        <h3>Questa ADMS Core VHDL-AMS</h3>
+                        <p class="product-id">ID: QA-VAMS-003</p>
+                        <p>VHDL-AMS 표준 지원으로 아날로그 및 혼합신호 모델링을 제공합니다.</p>
+                        <div class="product-tags">
+                            <span class="tag">VHDL-AMS</span>
+                            <span class="tag">Mixed Signal</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ModelSim Upgrade Tab -->
+            <div class="tab-content" id="upgrade">
+                <h2>ModelSim Upgrade Paths</h2>
+                <div class="upgrade-info">
+                    <div class="upgrade-card">
+                        <h3>ModelSim DE → Questa Base</h3>
+                        <p>ModelSim DE 사용자를 위한 Questa Base로의 업그레이드 경로</p>
+                        <ul>
+                            <li>향상된 성능 및 안정성</li>
+                            <li>최신 표준 지원</li>
+                            <li>확장된 디버깅 기능</li>
+                        </ul>
+                    </div>
+
+                    <div class="upgrade-card">
+                        <h3>ModelSim PE → Questa Base</h3>
+                        <p>ModelSim PE 사용자를 위한 Questa Base로의 업그레이드 경로</p>
+                        <ul>
+                            <li>동일한 기능 + 추가 혜택</li>
+                            <li>개선된 사용자 인터페이스</li>
+                            <li>향상된 기술 지원</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Use Cases Tab -->
+            <div class="tab-content" id="usecases">
+                <h2>Industry Use Cases</h2>
+                <div class="usecase-grid">
+                    <div class="usecase-card">
+                        <h3>Automotive</h3>
+                        <p>자동차 반도체 설계 및 ISO 26262 Safety 표준 준수 검증</p>
+                    </div>
+                    <div class="usecase-card">
+                        <h3>Aerospace & Defense</h3>
+                        <p>항공우주 및 국방 분야 Safety-Critical 시스템 검증</p>
+                    </div>
+                    <div class="usecase-card">
+                        <h3>Medical Devices</h3>
+                        <p>의료기기 반도체 설계 및 FDA 규제 준수 검증</p>
+                    </div>
+                    <div class="usecase-card">
+                        <h3>Industrial IoT</h3>
+                        <p>산업용 IoT 및 에지 컴퓨팅 시스템 검증</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <script>
+            // Tab switching functionality
+            document.addEventListener('DOMContentLoaded', function() {
+                const tabButtons = document.querySelectorAll('.tab-button');
+                const tabContents = document.querySelectorAll('.tab-content');
+
+                tabButtons.forEach(button => {
+                    button.addEventListener('click', () => {
+                        // Remove active class from all buttons and contents
+                        tabButtons.forEach(btn => btn.classList.remove('active'));
+                        tabContents.forEach(content => content.classList.remove('active'));
+
+                        // Add active class to clicked button and corresponding content
+                        button.classList.add('active');
+                        const targetTab = button.getAttribute('data-tab');
+                        document.getElementById(targetTab).classList.add('active');
+                    });
+                });
+            });
+        </script>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>회사 정보</h4>
+                    <p>(주)이디엠에프지</p>
+                    <p>대전 유성구 테크노3로 65<br>한신에스메카 637호</p>
+                    <p>대표전화: 042-867-0099</p>
+                    <p>이메일: edmfg-sales@edmfg.com</p>
+                </div>
+                <div class="footer-section">
+                    <h4>제품</h4>
+                    <a href="questa_products_webpage.html">Questa Product Portfolio</a><br>
+                    <a href="prodesign_systems.html">PRODESIGN Systems</a><br>
+                    <a href="coventor_platform.html">COVENTOR Platform</a><br>
+                    <a href="concept_engineering.html">CONCEPT ENGINEERING</a>
+                </div>
+                <div class="footer-section">
+                    <h4>솔루션</h4>
+                    <a href="do254_compliance.html">DO-254 Compliance</a><br>
+                    <a href="verification_services.html">Verification Services</a><br>
+                    <a href="#">PCB Simulation</a>
+                </div>
+                <div class="footer-section">
+                    <h4>Family Sites</h4>
+                    <a href="#">ED&C</a><br>
+                    <a href="#">EDMC</a><br>
+                    <a href="#">CAD</a><br>
+                    <a href="#">PADS</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 EDMFG. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+    <script src="header-loader.js"></script>
+    <script src="main.js"></script>
+</body>
+</html>

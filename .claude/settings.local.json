@@ -1,0 +1,24 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:www.edmfg.com)",
+      "Bash(curl:*)",
+      "WebFetch(domain:edmfg.com)",
+      "WebFetch(domain:eda.sw.siemens.com)",
+      "Bash(pm2 status:*)",
+      "Bash(pm2 delete:*)",
+      "Bash(pm2 start:*)",
+      "Bash(npx http-server:*)",
+      "Bash(pm2 restart:*)",
+      "Bash(pm2 kill:*)",
+      "Bash(netstat:*)",
+      "Bash(findstr:*)",
+      "Bash(taskkill:*)",
+      "Bash(git init:*)",
+      "Bash(git add:*)",
+      "Bash(git config:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}

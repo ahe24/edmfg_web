@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>문의하기 - EDMFG</title>
+    <link rel="stylesheet" href="style.css?v=3">
+    <link rel="icon" href="favicon.ico">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <!-- Header (loaded dynamically) -->
+        <div id="header-placeholder"></div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <div class="container">
+            <section class="page-header">
+                <h1>문의하기</h1>
+                <p>EDA 솔루션에 대한 문의사항이 있으시면 언제든지 연락주세요</p>
+            </section>
+
+            <div class="contact-section">
+                <div class="contact-grid">
+                    <!-- Contact Form -->
+                    <div class="contact-form">
+                        <h2>문의 양식</h2>
+                        <form id="contactForm">
+                            <div class="form-group">
+                                <label for="name">성명 *</label>
+                                <input type="text" id="name" name="name" required>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="company">회사명</label>
+                                <input type="text" id="company" name="company">
+                            </div>
+
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="email">이메일 *</label>
+                                    <input type="email" id="email" name="email" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="phone">전화번호</label>
+                                    <input type="tel" id="phone" name="phone">
+                                </div>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="subject">문의 유형</label>
+                                <select id="subject" name="subject">
+                                    <option value="">선택해주세요</option>
+                                    <option value="questa">Questa 제품 문의</option>
+                                    <option value="verification">검증 서비스 문의</option>
+                                    <option value="training">교육 및 컨설팅</option>
+                                    <option value="support">기술 지원</option>
+                                    <option value="partnership">파트너십</option>
+                                    <option value="other">기타</option>
+                                </select>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="message">문의 내용 *</label>
+                                <textarea id="message" name="message" rows="5" placeholder="EDA 솔루션에 대한 문의사항을 상세히 입력해주세요..." required></textarea>
+                            </div>
+
+                            <div class="form-group checkbox-group">
+                                <label class="checkbox-label">
+                                    <input type="checkbox" id="privacy" name="privacy" required>
+                                    개인정보 수집 및 이용에 동의합니다 *
+                                </label>
+                            </div>
+
+                            <button type="submit" class="submit-btn">문의 보내기</button>
+                        </form>
+                    </div>
+                </div>
+
+                <!-- Product Categories -->
+                <div class="product-categories">
+                    <h2>주요 제품 및 서비스</h2>
+                    <div class="category-grid">
+                        <div class="category-card">
+                            <h3>Questa 제품군</h3>
+                            <ul>
+                                <li>Questa Core (VHDL, Verilog, MixedHDL)</li>
+                                <li>Questa Prime (고성능 시뮬레이션)</li>
+                                <li>Questa Formal (형식 검증)</li>
+                                <li>Questa ADMS (아날로그/혼합신호)</li>
+                            </ul>
+                        </div>
+
+                        <div class="category-card">
+                            <h3>검증 서비스</h3>
+                            <ul>
+                                <li>RTL 시뮬레이션 및 검증</li>
+                                <li>Safety-Critical 시스템 검증</li>
+                                <li>DO-254 Compliance 검증</li>
+                                <li>하드웨어 보안 검증</li>
+                            </ul>
+                        </div>
+
+                        <div class="category-card">
+                            <h3>기술 지원</h3>
+                            <ul>
+                                <li>24/7 기술 지원 서비스</li>
+                                <li>온사이트 컨설팅</li>
+                                <li>맞춤형 교육 프로그램</li>
+                                <li>시스템 통합 지원</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Contact Information -->
+                    <div class="contact-info">
+                        <h2>연락처 정보</h2>
+
+                        <div class="contact-item">
+                            <h3>회사명</h3>
+                            <p>(주)이디엠에프지<br>Electronic Design Automation Manufacturing Group</p>
+                        </div>
+
+                        <div class="contact-item">
+                            <h3>주소</h3>
+                            <p>대전 유성구 테크노3로 65<br>한신에스메카 637호</p>
+                        </div>
+
+                        <div class="contact-item">
+                            <h3>전화</h3>
+                            <p>042-867-0099</p>
+                        </div>
+
+                        <div class="contact-item">
+                            <h3>이메일</h3>
+                            <p>edmfg-sales@edmfg.com</p>
+                        </div>
+
+                        <div class="contact-item">
+                            <h3>영업시간</h3>
+                            <p>평일 09:00 - 18:00<br>토요일, 일요일, 공휴일 휴무</p>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+
+
+
+
+        <script>
+            document.getElementById('contactForm').addEventListener('submit', function(e) {
+                e.preventDefault();
+                alert('문의가 접수되었습니다. 빠른 시일 내에 연락드리겠습니다.');
+            });
+        </script>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section footer-logo">
+                    <img src="resources/ci_logo/EDMFG_LOGO_only_green.png" alt="EDMFG Logo">
+                    <div class="footer-logo-text">EDMFG</div>
+                    <p>Electronic Design Automation Manufacturing Group</p>
+                </div>
+                <div class="footer-section">
+                    <h4>회사 정보</h4>
+                    <p>(주)이디엠에프지</p>
+                    <p>대전 유성구 테크노3로 65<br>한신에스메카 637호</p>
+                    <p>대표전화: 042-867-0099</p>
+                    <p>이메일: edmfg-sales@edmfg.com</p>
+                </div>
+                <div class="footer-section">
+                    <h4>제품</h4>
+                    <a href="questa_products_webpage.html">Questa Product Portfolio</a><br>
+                    <a href="prodesign_systems.html">PRODESIGN Systems</a><br>
+                    <a href="coventor_platform.html">COVENTOR Platform</a><br>
+                    <a href="concept_engineering.html">CONCEPT ENGINEERING</a>
+                </div>
+                <div class="footer-section">
+                    <h4>솔루션</h4>
+                    <a href="do254_compliance.html">DO-254 Compliance</a><br>
+                    <a href="verification_services.html">Verification Services</a><br>
+                    <a href="#">PCB Simulation</a>
+                </div>
+                <div class="footer-section">
+                    <h4>Family Sites</h4>
+                    <a href="#">ED&C</a><br>
+                    <a href="#">EDMC</a><br>
+                    <a href="#">CAD</a><br>
+                    <a href="#">PADS</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 EDMFG. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+    <script src="header-loader.js"></script>
+    <script src="main.js"></script>
+</body>
+</html>

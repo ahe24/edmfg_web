@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="EDMFG - EDA 솔루션 및 Safety-Critical 하드웨어 개발 전문기업">
+    <title>EDMFG - Electronic Design Automation Manufacturing Group</title>
+
+    <link rel="stylesheet" href="style.css?v=3">
+    <link rel="icon" href="favicon.ico">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+
+        <!-- Header (loaded dynamically) -->
+        <div id="header-placeholder"></div>
+        <script>
+          fetch('header.html')
+            .then(res => res.text())
+            .then(html => {
+              const placeholder = document.getElementById('header-placeholder');
+              if (placeholder) {
+                placeholder.outerHTML = html;
+                
+              }
+            });
+        </script>
+
+        <!-- Mobile Navigation Overlay -->
+        <div class="mobile-nav" id="mobileNav">
+
+            <div class="mobile-nav-menu">
+                <div class="mobile-nav-item">
+                    <button class="mobile-nav-toggle" data-target="company-dropdown">
+                        회사소개
+                    </button>
+                    <div class="mobile-dropdown" id="company-dropdown">
+                        <a href="#" class="mobile-dropdown-item">회사개요</a>
+                        <a href="#" class="mobile-dropdown-item">대표인사말</a>
+                        <a href="#" class="mobile-dropdown-item">회사연혁</a>
+                        <a href="#" class="mobile-dropdown-item">오시는길</a>
+                    </div>
+                </div>
+
+                <div class="mobile-nav-item">
+                    <button class="mobile-nav-toggle" data-target="products-dropdown">
+                        제품
+                    </button>
+                    <div class="mobile-dropdown" id="products-dropdown">
+                        <a href="questa_products_webpage.html" class="mobile-dropdown-item">Questa Product Portfolio</a>
+                        <a href="prodesign_systems.html" class="mobile-dropdown-item">PRODESIGN Systems</a>
+                        <a href="coventor_platform.html" class="mobile-dropdown-item">COVENTOR Platform</a>
+                        <a href="concept_engineering.html" class="mobile-dropdown-item">CONCEPT ENGINEERING</a>
+                    </div>
+                </div>
+
+                <div class="mobile-nav-item">
+                    <button class="mobile-nav-toggle" data-target="solutions-dropdown">
+                        솔루션
+                    </button>
+                    <div class="mobile-dropdown" id="solutions-dropdown">
+                        <a href="do254_compliance.html" class="mobile-dropdown-item">DO-254 Compliance</a>
+                        <a href="verification_services.html" class="mobile-dropdown-item">Verification Services</a>
+                        <a href="#" class="mobile-dropdown-item">PCB Design Support</a>
+                        <a href="#" class="mobile-dropdown-item">Technical Consulting</a>
+                    </div>
+                </div>
+
+                <div class="mobile-nav-item">
+                    <button class="mobile-nav-toggle" data-target="services-dropdown">
+                        서비스
+                    </button>
+                    <div class="mobile-dropdown" id="services-dropdown">
+                        <a href="#" class="mobile-dropdown-item">기술컨설팅</a>
+                        <a href="#" class="mobile-dropdown-item">시스템통합</a>
+                        <a href="#" class="mobile-dropdown-item">교육훈련</a>
+                    </div>
+                </div>
+
+                <div class="mobile-nav-item">
+                    <button class="mobile-nav-toggle" data-target="support-dropdown">
+                        지원
+                    </button>
+                    <div class="mobile-dropdown" id="support-dropdown">
+                        <a href="#" class="mobile-dropdown-item">기술지원</a>
+                        <a href="#" class="mobile-dropdown-item">문서자료</a>
+                        <a href="#" class="mobile-dropdown-item">연락처</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <h1>Smart Factory Solution</h1>
+            <p>
+                항공 우주, 원전, 방위산업, 철도 등의 산업 분야에서 민감 안전(Safety-Critical) 부문에 대한
+                표준 인증(DO-254)이 가능한 하드웨어 개발 솔루션과 SMT 공정의 주요 관리 포인트를
+                하나의 플랫폼에서 관리할 수 있는 스마트 팩토리 솔루션을 제공합니다.
+            </p>
+            <a href="#services" class="cta-button">솔루션 살펴보기</a>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services">
+        <div class="container">
+            <div class="section-title">
+                <h2>전문 솔루션</h2>
+                <p>안전이 중요한 산업 분야를 위한 검증된 EDA 솔루션과 전문 서비스를 제공합니다</p>
+            </div>
+
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">🛡️</div>
+                    <h3>DO-254 Compliance</h3>
+                    <p>항공전자 하드웨어 설계 보증을 위한 DO-254 표준 인증 솔루션으로 민감 안전 부문의 하드웨어 개발을 지원합니다.</p>
+                    <a href="do254_compliance.html" class="service-link">자세히 보기 →</a>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">✅</div>
+                    <h3>Verification Services</h3>
+                    <p>RTL 시뮬레이션, 코드 커버리지, CDC 분석 등 포괄적인 검증 서비스로 설계 품질을 보장합니다.</p>
+                    <a href="#" class="service-link">자세히 보기 →</a>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">🔧</div>
+                    <h3>FPGA Prototyping</h3>
+                    <p>proFPGA 시스템을 활용한 고성능 FPGA 프로토타이핑 솔루션으로 최대 120M ASIC gate를 지원합니다.</p>
+                    <a href="prodesign_systems.html" class="service-link">PRODESIGN 제품 보기 →</a>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">📡</div>
+                    <h3>PCB Simulation</h3>
+                    <p>Signal Integrity와 Power Integrity 분석을 통해 고속 신호 품질과 전원 안정성을 검증합니다.</p>
+                    <a href="#" class="service-link">자세히 보기 →</a>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">🔬</div>
+                    <h3>Siemens EDA Verification</h3>
+                    <p>Questa 제품군을 통한 포괄적인 검증 솔루션. 시뮬레이션, 정적 분석, 형식 검증, 아날로그 혼합 신호 검증을 제공합니다.</p>
+                    <a href="questa_products_webpage.html" class="service-link">Questa 제품 보기 →</a>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">⚗️</div>
+                    <h3>MEMS Solutions</h3>
+                    <p>COVENTOR 플랫폼을 활용한 MEMS 디바이스 설계 및 가상 제조 시뮬레이션 솔루션을 제공합니다.</p>
+                    <a href="#" class="service-link">자세히 보기 →</a>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">🏗️</div>
+                    <h3>System Integration</h3>
+                    <p>H/W, S/W, N/W 인프라 구축과 맞춤형 IT 컨설팅으로 최적의 시스템 환경을 제공합니다.</p>
+                    <a href="#" class="service-link">자세히 보기 →</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact & Lead Generation Section -->
+    <section class="contact-section" id="contact">
+        <div class="container">
+            <div class="section-title">
+                <h2>프로젝트 상담 문의</h2>
+                <p>전문가와 함께 최적의 EDA 솔루션을 설계하세요</p>
+            </div>
+
+            <div class="contact-container">
+                <div class="contact-info-grid">
+                    <div class="contact-info-card">
+                        <div class="contact-icon">📧</div>
+                        <h3>이메일 문의</h3>
+                        <p>edmfg-sales@edmfg.com</p>
+                        <p>24시간 내 답변 보장</p>
+                    </div>
+
+                    <div class="contact-info-card">
+                        <div class="contact-icon">📞</div>
+                        <h3>전화 상담</h3>
+                        <p>042-867-0099</p>
+                        <p>평일 09:00 - 18:00</p>
+                    </div>
+
+                    <div class="contact-info-card">
+                        <div class="contact-icon">🏢</div>
+                        <h3>방문 상담</h3>
+                        <p>대전광역시 유성구</p>
+                        <p>사전 예약 필수</p>
+                    </div>
+                </div>
+
+                <div class="contact-form-container">
+                    <h3>빠른 상담 신청</h3>
+                    <form class="contact-form" id="contactForm">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="company">회사명 *</label>
+                                <input type="text" id="company" name="company" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="name">담당자명 *</label>
+                                <input type="text" id="name" name="name" required>
+                            </div>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="email">이메일 *</label>
+                                <input type="email" id="email" name="email" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="phone">연락처 *</label>
+                                <input type="tel" id="phone" name="phone" required>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="industry">산업 분야</label>
+                            <select id="industry" name="industry">
+                                <option value="">선택해주세요</option>
+                                <option value="automotive">자동차</option>
+                                <option value="aerospace">항공우주</option>
+                                <option value="telecommunications">통신</option>
+                                <option value="medical">의료기기</option>
+                                <option value="industrial">산업 자동화</option>
+                                <option value="consumer">소비자 전자</option>
+                                <option value="semiconductor">반도체</option>
+                                <option value="other">기타</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="interest">관심 제품 *</label>
+                            <div class="checkbox-group">
+                                <label class="checkbox-label">
+                                    <input type="checkbox" name="interest" value="questa">
+                                    <span class="checkmark"></span>
+                                    Siemens EDA Questa 검증 도구
+                                </label>
+                                <label class="checkbox-label">
+                                    <input type="checkbox" name="interest" value="prodesign">
+                                    <span class="checkmark"></span>
+                                    PRODESIGN FPGA 프로토타이핑
+                                </label>
+                                <label class="checkbox-label">
+                                    <input type="checkbox" name="interest" value="coventor">
+                                    <span class="checkmark"></span>
+                                    COVENTOR MEMS 솔루션
+                                </label>
+                                <label class="checkbox-label">
+                                    <input type="checkbox" name="interest" value="concept">
+                                    <span class="checkmark"></span>
+                                    CONCEPT ENGINEERING 도구
+                                </label>
+                                <label class="checkbox-label">
+                                    <input type="checkbox" name="interest" value="consulting">
+                                    <span class="checkmark"></span>
+                                    기술 컨설팅 서비스
+                                </label>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="projectScope">프로젝트 규모</label>
+                            <select id="projectScope" name="projectScope">
+                                <option value="">선택해주세요</option>
+                                <option value="pilot">파일럿 프로젝트 (1-6개월)</option>
+                                <option value="medium">중간 규모 (6-12개월)</option>
+                                <option value="large">대규모 프로젝트 (1년 이상)</option>
+                                <option value="ongoing">지속적 파트너십</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="timeline">예상 시작 시기</label>
+                            <select id="timeline" name="timeline">
+                                <option value="">선택해주세요</option>
+                                <option value="immediate">즉시</option>
+                                <option value="1month">1개월 이내</option>
+                                <option value="3months">3개월 이내</option>
+                                <option value="6months">6개월 이내</option>
+                                <option value="planning">계획 단계</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="message">프로젝트 상세 내용</label>
+                            <textarea id="message" name="message" rows="4" placeholder="프로젝트 요구사항, 기술적 도전과제, 기대 효과 등을 자세히 작성해주세요."></textarea>
+                        </div>
+
+                        <div class="form-group">
+                            <label class="checkbox-label">
+                                <input type="checkbox" name="privacy" required>
+                                <span class="checkmark"></span>
+                                개인정보 수집 및 이용에 동의합니다. *
+                            </label>
+                            <label class="checkbox-label">
+                                <input type="checkbox" name="marketing">
+                                <span class="checkmark"></span>
+                                마케팅 정보 수신에 동의합니다. (선택)
+                            </label>
+                        </div>
+
+                        <button type="submit" class="submit-btn">
+                            <span class="btn-text">상담 신청하기</span>
+                            <span class="btn-loading" style="display: none;">전송 중...</span>
+                        </button>
+                    </form>
+
+                    <div class="form-success" id="formSuccess" style="display: none;">
+                        <div class="success-icon">✅</div>
+                        <h3>상담 신청이 완료되었습니다!</h3>
+                        <p>24시간 내에 담당자가 연락드리겠습니다.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>회사 정보</h4>
+                    <p>(주)이디엠에프지</p>
+                    <p>대전 유성구 테크노3로 65<br>한신에스메카 637호</p>
+                    <p>대표전화: 042-867-0099</p>
+                    <p>이메일: edmfg-sales@edmfg.com</p>
+                </div>
+
+                <div class="footer-section">
+                    <h4>제품</h4>
+                    <a href="questa_products_webpage.html">Questa Product Portfolio</a><br>
+                    <a href="prodesign_systems.html">PRODESIGN Systems</a><br>
+                    <a href="coventor_platform.html">COVENTOR Platform</a><br>
+                    <a href="concept_engineering.html">CONCEPT ENGINEERING</a>
+                </div>
+
+                <div class="footer-section">
+                    <h4>솔루션</h4>
+                    <a href="do254_compliance.html">DO-254 Compliance</a><br>
+                    <a href="verification_services.html">Verification Services</a><br>
+                    <a href="#">PCB Simulation</a>
+                </div>
+
+                <div class="footer-section">
+                    <h4>Family Sites</h4>
+                    <a href="#">ED&C</a><br>
+                    <a href="#">EDMC</a><br>
+                    <a href="#">CAD</a><br>
+                    <a href="#">PADS</a>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2024 EDMFG. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="header-loader.js"></script>
+    <script src="main.js"></script>
+</body>
+</html>
