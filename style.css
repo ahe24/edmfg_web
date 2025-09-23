@@ -376,58 +376,153 @@
             font-weight: 400;
         }
 
-        /* Features Section */
-        .company-features {
+        /* Infographic Section */
+        .company-infographic {
             padding: 80px 0;
+            background: linear-gradient(135deg, #f8fafc 0%, white 100%);
         }
 
-        .features-container {
-            display: grid;
-            grid-template-columns: 1fr 1fr;
-            gap: 80px;
-            max-width: 900px;
+        .infographic-container {
+            max-width: 1100px;
             margin: 0 auto;
+            display: flex;
+            flex-direction: column;
+            gap: 80px;
         }
 
-        .feature-column h3 {
-            font-size: 24px;
-            font-weight: 500;
+        .infographic-section {
+            text-align: center;
+        }
+
+        .infographic-title {
+            font-size: 32px;
+            font-weight: 600;
             color: var(--primary-color);
-            margin-bottom: 30px;
+            margin-bottom: 50px;
             position: relative;
         }
 
-        .feature-column h3::after {
+        .infographic-title::after {
             content: '';
             position: absolute;
-            bottom: -8px;
-            left: 0;
-            width: 40px;
-            height: 3px;
-            background: var(--accent-color);
+            bottom: -15px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 80px;
+            height: 4px;
+            background: linear-gradient(90deg, var(--accent-color), #00b894);
+            border-radius: 2px;
         }
 
-        .feature-items {
+        /* Key Features Grid */
+        .infographic-grid {
+            display: grid;
+            grid-template-columns: repeat(5, 1fr);
+            gap: 30px;
+            margin-bottom: 40px;
+        }
+
+        .infographic-item {
             display: flex;
             flex-direction: column;
-            gap: 20px;
-        }
-
-        .feature-items .item {
-            padding: 15px 0;
-            font-size: 16px;
-            color: var(--text-dark);
-            border-bottom: 1px solid #f1f5f9;
+            align-items: center;
+            text-align: center;
             transition: all 0.3s ease;
         }
 
-        .feature-items .item:hover {
-            color: var(--primary-color);
-            padding-left: 10px;
+        .infographic-item:hover {
+            transform: translateY(-10px);
         }
 
-        .feature-items .item:last-child {
-            border-bottom: none;
+        .infographic-icon {
+            margin-bottom: 20px;
+        }
+
+        .icon-circle {
+            width: 80px;
+            height: 80px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, var(--accent-color) 0%, #00b894 100%);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            box-shadow: 0 8px 25px rgba(0, 212, 170, 0.3);
+            transition: all 0.3s ease;
+        }
+
+        .infographic-item:hover .icon-circle {
+            box-shadow: 0 12px 35px rgba(0, 212, 170, 0.4);
+            transform: scale(1.1);
+        }
+
+        .infographic-content h4 {
+            font-size: 16px;
+            font-weight: 600;
+            color: var(--primary-color);
+            margin-bottom: 8px;
+        }
+
+        .infographic-content p {
+            font-size: 14px;
+            color: var(--text-light);
+            line-height: 1.4;
+        }
+
+        /* Business Areas Grid */
+        .business-areas-grid {
+            display: grid;
+            grid-template-columns: repeat(5, 1fr);
+            gap: 40px;
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+
+        .business-area-item {
+            text-align: center;
+            transition: all 0.3s ease;
+        }
+
+        .business-area-item:hover {
+            transform: translateY(-10px);
+        }
+
+        .business-icon {
+            margin-bottom: 25px;
+        }
+
+        .hexagon {
+            width: 100px;
+            height: 100px;
+            background: linear-gradient(135deg, var(--primary-color) 0%, var(--secondary-color) 100%);
+            border-radius: 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            margin: 0 auto;
+            position: relative;
+            box-shadow: 0 8px 25px rgba(0, 0, 40, 0.15);
+            transition: all 0.3s ease;
+        }
+
+        .business-area-item:hover .hexagon {
+            box-shadow: 0 15px 40px rgba(0, 0, 40, 0.25);
+            transform: scale(1.05);
+        }
+
+        .business-area-item h4 {
+            font-size: 18px;
+            font-weight: 600;
+            color: var(--primary-color);
+            margin-bottom: 12px;
+            line-height: 1.3;
+        }
+
+        .business-area-item p {
+            font-size: 14px;
+            color: var(--text-light);
+            line-height: 1.5;
         }
 
         /* Partnership Section */
@@ -534,6 +629,28 @@
         }
 
         /* Responsive Design */
+        @media (max-width: 1024px) {
+            .infographic-grid {
+                grid-template-columns: repeat(3, 1fr);
+                gap: 25px;
+            }
+
+            .business-areas-grid {
+                grid-template-columns: repeat(3, 1fr);
+                gap: 30px;
+            }
+
+            .hexagon {
+                width: 80px;
+                height: 80px;
+            }
+
+            .icon-circle {
+                width: 70px;
+                height: 70px;
+            }
+        }
+
         @media (max-width: 768px) {
             .company-intro {
                 padding: 60px 0;
@@ -548,9 +665,27 @@
                 font-size: 16px;
             }
 
-            .features-container {
-                grid-template-columns: 1fr;
-                gap: 50px;
+            .company-infographic {
+                padding: 60px 0;
+            }
+
+            .infographic-container {
+                gap: 60px;
+            }
+
+            .infographic-title {
+                font-size: 28px;
+                margin-bottom: 40px;
+            }
+
+            .infographic-grid {
+                grid-template-columns: repeat(2, 1fr);
+                gap: 20px;
+            }
+
+            .business-areas-grid {
+                grid-template-columns: repeat(2, 1fr);
+                gap: 25px;
             }
 
             .partnership-content h3 {
@@ -569,6 +704,40 @@
             .info-layout {
                 grid-template-columns: 1fr;
                 gap: 40px;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .infographic-grid {
+                grid-template-columns: 1fr;
+                gap: 30px;
+            }
+
+            .business-areas-grid {
+                grid-template-columns: 1fr;
+                gap: 30px;
+            }
+
+            .infographic-title {
+                font-size: 24px;
+            }
+
+            .icon-circle {
+                width: 60px;
+                height: 60px;
+            }
+
+            .hexagon {
+                width: 70px;
+                height: 70px;
+            }
+
+            .business-area-item h4 {
+                font-size: 16px;
+            }
+
+            .infographic-content h4 {
+                font-size: 14px;
             }
         }
 
