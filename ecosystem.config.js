@@ -1,9 +1,9 @@
 module.exports = {
   apps: [{
     name: 'edmfg-website',
-        script: 'npx http-server -p 4200',
+        script: 'npx',
+    args: ['http-server', '-p', '4200'],
     exec_mode: 'fork',
-    interpreter: 'cmd',
     cwd: './',
     instances: 1,
     autorestart: true,

@@ -16,7 +16,10 @@
       "Bash(taskkill:*)",
       "Bash(git init:*)",
       "Bash(git add:*)",
-      "Bash(git config:*)"
+      "Bash(git config:*)",
+      "Bash(npm install:*)",
+      "mcp__context7__resolve-library-id",
+      "WebSearch"
     ],
     "deny": [],
     "ask": []
